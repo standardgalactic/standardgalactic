@@ -88,6 +88,58 @@ Some results could have issues.
 
 # Work in Progress
 
+[Optimization of the Wrong World](https://standardgalactic.github.io/research/optimization-of-the-wrong-world.pdf)
+
+* [Why the Best Infrastructure Is Bad for Business](https://standardgalactic.github.io/research/optimization-of-the-wrong-world-oscilloscope.html)
+
+[The Preservation of Corrective Processes](https://standardgalactic.github.io/alignment/corrective-processes.pdf)
+
+* [Why Facts Fail Without Corrective Processes](https://standardgalactic.github.io/alignment/corrective-processes-oscilloscope.html)
+
+[Identifiability and Perturbation Closure in a QCD Vacuum Dark Energy Model](https://standardgalactic.github.io/dark-energy/qcd_vacuum_dark_energy_identifiability.pdf)
+
+* [Why QCD Dark Energy Models Fail](https://standardgalactic.github.io/dark-energy/)
+
+[The Infantilization of Artificial Intelligence](https://standardgalactic.github.io/alignment/infantilization.pdf)
+
+* [Why Powerful Machines Hide Behind Cartoons](https://standardgalactic.github.io/alignment/infantilization-oscilloscope.html)
+
+[Computational Asymmetry](https://standardgalactic.github.io/admissibility-lab/computational-asymmetry.pdf)
+
+* [Why Physics Protects Modern Encryption](https://standardgalactic.github.io/admissibility-lab/computational-asymmetry-oscilloscope.html)
+
+[The Geometry of Concealment](https://standardgalactic.github.io/admissibility-lab/geometry-of-concealment.pdf)
+
+* [Why Perfect Math Cannot Break Encryption](https://standardgalactic.github.io/admissibility-lab/geometry-of-concealment-oscilloscope.html)
+
+[Persistent Learning Systems](https://standardgalactic.github.io/admissibility-lab/persistent-learning-systems.pdf)
+
+* [Beyond Static Models with Incremental Learning](https://standardgalactic.github.io/admissibility-lab/persistent-learning-systems-oscilloscope.html)
+
+[The Heritability of a Definition](https://standardgalactic.github.io/research/heritability-of-a-definition.pdf)
+
+* [The Math Behind Diagnostic Labels](https://standardgalactic.github.io/research/heritability-of-a-definition-oscilloscope.html)
+
+[The Self-Undermining Character of Intelligence](https://standardgalactic.github.io/research/self-undermining-intelligence.pdf)
+
+* [Why Intelligence Sabotages Real Learning](https://standardgalactic.github.io/research/self-undermining-intelligence-oscilloscope.html)
+
+[Manufactured Leisure and the Neglect of the Living World](https://standardgalactic.github.io/antivenom/rhetoric/manufactured-leisure.pdf)
+
+* [The Price of Getting Away](https://standardgalactic.github.io/antivenom/rhetoric/manufactured-leisure-oscilloscope.html)
+
+[The Privatization of Existence](https://standardgalactic.github.io/research/privatization-of-existence.pdf)
+
+* [Why Technology Cannot Fix Daily Exhaustion](https://standardgalactic.github.io/research/privatization-of-existence-oscilloscope.html)
+
+[The Combinatorial Impossibility of Universal Self-Promotion](https://standardgalactic.github.io/antivenom/economics/universal-self-promotion.pdf)
+
+* [Why the Creator Economy Is Mathematically Impossible](https://standardgalactic.github.io/antivenom/economics/universal-self-promotion-oscilloscope.html)
+
+[The Retrospective Collapse of Anonymity](https://standardgalactic.github.io/research/retrospective_collapse_of_anonymity.pdf)
+
+* [Environmental Side Channels and the Expiration of Privacy](https://standardgalactic.github.io/research/retrospective-collapse-oscilloscope.html)
+
 [Revision Native Media](https://standardgalactic.github.io/research/version-control/revision-native-media.pdf)
 
 * [The Blueprint for Revision-Native Media](https://standardgalactic.github.io/research/version-control/)
@@ -108,7 +160,7 @@ Some results could have issues.
 
 [Spherepop Development Kernel](https://standardgalactic.github.io/spherepop-kernel/development-protocol/spec/spherepop_development_protocol.pdf)
 
-* [The Spherepop Protocol for AI Code Maintenance](https://standardgalactic.github.io/spherepop-kernel/audioscope)
+* [Audio Overview](https://standardgalactic.github.io/spherepop-kernel/audioscope)
 
 * [Project](https://github.com/standardgalactic/spherepop-kernel/blob/main/development-protocol/README.md)
 
@@ -339,8 +391,6 @@ Budgeted Repair and Convention Inheritance in Small Systems
 [Wireheading and the Conditions of a Common World](https://standardgalactic.github.io/antivenom/wireheading_common_world.pdf)
 
 * [When the Dashboard Eats the Engine](https://standardgalactic.github.io/antivenom/wireheading-visualizer.html)
-
-[Blender as an Experimental Workshop](https://standardgalactic.github.io/Centerfuge/blender-textbook.pdf) — *Textbook*
 
 [Drifting Scripts](https://standardgalactic.github.io/alphabet/drifting-scripts.pdf)
 
@@ -1005,7 +1055,11 @@ Admissibility Manifolds, Projection Geometry, and the Emergence of Observable Ph
 -->
 [Beyond Parentheses](https://standardgalactic.github.io/spherepop/textbook/beyond-parentheses.pdf) — *Introduction to Spherepop*
 
+* [Replacing Parentheses with Spherepop Calculus](https://standardgalactic.github.io/spherepop/textbook/)
+
 [A Historical Foundation for Dependent Type Theory](https://standardgalactic.github.io/spherepop/textbook/dependent-type-theory.pdf)
+
+* [Why Spherepop Gives Math a Memory](https://standardgalactic.github.io/spherepop/textbook/dependent-type-theory-oscilloscope.html)
 
 <!-- [Types as Refusal Structures](https://standardgalactic.github.io/spherepop/textbook/refusal-structures.pdf) -->
 
@@ -1075,6 +1129,10 @@ An information-theoretic framework for analyzing documentaries, dramatizations, 
 [Self-Report and the Underdetermination of Mechanism](https://standardgalactic.github.io/alignment/research/self_report_underdetermination.pdf)
 
 * [AI Introspection Is Just a Reflex](https://standardgalactic.github.io/alignment/research/inference-scope.html?track=introspection)
+
+[Occupational Suffering](https://standardgalactic.github.io/research/occupational-suffering.pdf)
+
+* [Who Pays for Your Indoor Comfort](https://standardgalactic.github.io/research/occupational-suffering-oscilloscope.html)
 
 [Displaced Harm](https://standardgalactic.github.io/alignment/displaced-harm.pdf)
 
@@ -1209,6 +1267,12 @@ This collection examines a shared structural problem across cognition, instituti
 
 
 # Epistemology
+
+[On The Reception of the Study of Pseudo-Profound Bullshit](https://standardgalactic.github.io/antivenom/rhetoric/unwarranted-disbelief.pdf)
+
+Definitions, Elementary Results, and an Empirical Programme for the Measurement of Unwarranted Disbelief
+
+* [The Flawed Science of Bullshit Detection](https://standardgalactic.github.io/antivenom/rhetoric/unwarranted-disbelief-oscilloscope.html)
 
 [Geometry, Cognition, and the Transparency of Computation](https://standardgalactic.github.io/spherepop/admissibility/spherepop-monograph.pdf)
 
@@ -1617,7 +1681,18 @@ An exploration of difficulty, abstraction, and intelligence that treats cognitio
 
 # Research Projects
 
+[Geometry as Executable Specification](https://standardgalactic.github.io/blender-experiments/executable-geometry.pdf)
+
+* [Why 3D Models Are Becoming Code](https://standardgalactic.github.io/blender-experiments/audioscope.html)
+
+* [Executable Geometry](https://standardgalactic.github.io/blender-experiments/Executable_Geometry.pdf) — *Slides*
+
 [Blender Experiments](https://github.com/standardgalactic/blender-experiments)
+
+<!--
+[Blender as an Experimental Workshop](https://standardgalactic.github.io/Centerfuge/blender-textbook.pdf) — *Textbook*
+-->
+
 <!--
 [Univalent Photonics](https://standardgalactic.github.io/alphabet/physics/univalent-photonics.pdf)
 
