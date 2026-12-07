@@ -88,6 +88,18 @@ Some results could have issues.
 
 # Work in Progress
 
+[Recognition Without Understanding](https://standardgalactic.github.io/research/recognition-without-understanding.pdf)
+
+* [The Math Behind Internet Cancel Culture](https://standardgalactic.github.io/research/recognition-without-understanding-oscilloscope.html)
+
+[The Substitution of Judgement](https://standardgalactic.github.io/standardgalactic/substitution-of-judgement.pdf)
+
+* [When Tools Become Obstacles](https://standardgalactic.github.io/standardgalactic/substitution-of-judgement-oscilloscope.html)
+
+[Language Model Construction in Spherepop](https://standardgalactic.github.io/spherepop-llm/language-model-construction.pdf)
+
+* [How Spherepop Builds Verifiable AI](https://standardgalactic.github.io/spherepop-llm/)
+
 [Representation is Not Execution](https://standardgalactic.github.io/research/representation-is-not-execution.pdf)
 
 * [The Hidden Cost of Exactness](https://standardgalactic.github.io/research/representation-is-not-execution-oscilloscope.html)
@@ -1179,7 +1191,7 @@ A critique of brain-computer interfaces, arguing that replacing buttons and keyb
 
 [The Manufacture of Significance](https://standardgalactic.github.io/alignment/retroscope/manufacture-of-significance.pdf)
 
-* [How AI Agents Sway Human Judgment](https://standardgalactic.github.io/alignment/retroscope/)
+* [How AI Agents Sway Human Judgement](https://standardgalactic.github.io/alignment/retroscope/)
 
 [Adversarial Epistemic Closure](https://standardgalactic.github.io/unscannable-interfaces/adversarial-epistemic-closure.pdf)
 <!--
@@ -1325,6 +1337,10 @@ A cosmology in which matter, galaxies, stars, life, and other complex structures
 [Where Fields Meet](https://standardgalactic.github.io/cosmology/where-fields-meet.pdf)
 
 * [Physics Without a Spacetime Grid](https://standardgalactic.github.io/cosmology/)
+
+[Intelligence as Structural Compression](https://standardgalactic.github.io/alphabet/essay/intelligence-as-structural-compression.pdf)
+
+* [Redundancy Versus Resilience in Complex Systems](https://standardgalactic.github.io/alphabet/essay/)
 
 [Computational Obstruction](https://standardgalactic.github.io/laboratory/computational-obstruction.pdf)
 

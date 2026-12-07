@@ -1,0 +1,1625 @@
+WEBVTT
+
+00:00.000 --> 00:06.740
+Imagine, imagine you are standing in a really dense, just completely unfamiliar wooded area.
+
+00:07.020 --> 00:12.360
+You've, you've just woken up from a nap in the passenger seat of a car and you desperately need
+
+00:12.360 --> 00:17.160
+to coordinate with relatives who are, you know, traveling in a totally separate vehicle somewhere
+
+00:17.160 --> 00:23.380
+miles behind you. Right. A classic sort of anxiety scenario. Exactly. So you reach into your pocket
+
+00:23.380 --> 00:28.600
+and you pull out your smartphone. It's fully charged. It's connected to a network. It is
+
+00:28.600 --> 00:34.800
+sitting right there in the palm of your hand. But when you look at the screen, every single
+
+00:34.800 --> 00:39.940
+application you would normally use to make a phone call or send a message, it's just, it's completely
+
+00:39.940 --> 00:46.860
+hidden. Oh, wow. Yeah. You swipe, you search, and you finally manage to locate an icon for a
+
+00:46.860 --> 00:53.900
+communication app. You tap it, but instead of the dial pad opening up, the, the entire screen is
+
+00:53.900 --> 01:00.640
+instantly hijacked by this hostile advertiser takeover. And right in the center of the screen,
+
+01:01.100 --> 01:09.400
+a timer pops up. Let me guess, you can't skip it. No, you cannot skip it. It demands an 87 second
+
+01:09.400 --> 01:16.740
+wait before the application will even unlock. Like 87 seconds of just dead, unusable time standing
+
+01:16.740 --> 01:23.500
+between you and the family you desperately need to reach. It is a profoundly suffocating image,
+
+01:23.600 --> 01:28.880
+isn't it? I mean, the sheer proximity of the solution makes the obstruction feel so much worse.
+
+01:29.260 --> 01:34.240
+Suffocating is literally the perfect word for it. And the reason I am asking you, the listener,
+
+01:34.300 --> 01:39.580
+to put yourself in that exact, you know, frustrating scenario right at the top of our deep dive today
+
+01:39.580 --> 01:45.840
+is because that scenario isn't actually a hypothetical. Right. It is a highly specific
+
+01:45.840 --> 01:54.720
+literal dream recorded by an independent researcher named Flyxion. This is from a December 2026 paper
+
+01:54.720 --> 02:00.960
+titled The Substitution of Judgment, Credentials, Provenance, and Categorical Contempt.
+
+02:01.100 --> 02:06.100
+Which is a heavy title, but it's... It's incredibly dense. Yeah. But our mission for this deep dive
+
+02:06.100 --> 02:13.260
+is to use this fascinating paper to, well, to uncover the hidden architecture of why the systems,
+
+02:14.080 --> 02:19.040
+the digital tools, and the physical institutions we rely on every single day to reach knowledge,
+
+02:19.260 --> 02:25.940
+or even just connect with other human beings, suddenly feel like massive, insurmountable obstacles.
+
+02:26.720 --> 02:31.920
+Yeah. We are trying to find a shortcut to understanding the friction of modern life,
+
+02:31.940 --> 02:35.420
+really, without drowning in information overload. Exactly.
+
+02:35.420 --> 02:42.240
+Okay. Let's unpack this. Because Flyxion's paper is a remarkable place to look for that shortcut.
+
+02:42.580 --> 02:47.300
+They don't start with, you know, data tables or algorithmic diagrams.
+
+02:47.740 --> 02:52.540
+No. They start with the raw psychology of that dream. And the author explicitly states,
+
+02:52.780 --> 02:58.660
+they aren't offering this dream sequence as scientific evidence. Right. It's used as a mechanism
+
+02:58.660 --> 03:03.120
+to isolate a structural problem we face constantly in our waking lives.
+
+03:03.640 --> 03:07.660
+But before we dissect the smartphone part of the dream, we actually have to back up,
+
+03:07.720 --> 03:11.200
+because that was only the second half of the sequence. Right. The journey to the river.
+
+03:11.600 --> 03:16.220
+Yeah. The dream actually starts with an even more haunting physical landscape. So the traveler in this
+
+03:16.220 --> 03:22.480
+dream needs to cross a massive river by ferry. They arrive in a red car, but they are forced to abandon the
+
+03:22.480 --> 03:28.220
+vehicle at the top of this long, really steep hill. Which already sets this tone of, you know,
+
+03:28.260 --> 03:33.660
+things not working as intended. Definitely. So they make this arduous descent down to the water on
+
+03:33.660 --> 03:39.000
+foot. But when they finally reach the bottom, there is no ferry. There isn't even a working landing.
+
+03:39.300 --> 03:43.640
+What they find is a series of completely abandoned piers. Just sitting there.
+
+03:43.640 --> 03:48.740
+Just sitting there. The physical infrastructure of passage is right in front of them. The piers look
+
+03:48.740 --> 03:54.160
+perfectly functional, but there are no vessels. There are no schedules posted anywhere. The entire
+
+03:54.160 --> 03:59.980
+area is deserted. And, you know, the visual of the abandoned piers is absolutely crucial for
+
+03:59.980 --> 04:06.200
+Flyxion's argument, because the dreamer recognizes the piers immediately. The physical shape of the
+
+04:06.200 --> 04:11.480
+institution, the thing that was built to facilitate movement, it survived. The wood, the concrete,
+
+04:11.480 --> 04:16.820
+structural engineering, it is all perfectly intact. Exactly. But the relationship between that
+
+04:16.820 --> 04:21.860
+physical infrastructure and its actual defining purpose has completely evaporated.
+
+04:22.180 --> 04:27.660
+It's a bridge to nowhere. I mean, a pier exists for one reason, right? To receive a boat so you can
+
+04:27.660 --> 04:32.620
+cross the water. But here, it's just taking up space. It's mimicking the aesthetic of a departure
+
+04:32.620 --> 04:38.440
+point without offering any actual departure. Which introduces the central driving question of
+
+04:38.440 --> 04:44.160
+Flyxion's entire research paper. What exactly is happening structurally when the specific tools
+
+04:44.160 --> 04:49.520
+and institutions we built to reach other people become the very barriers preventing us from reaching
+
+04:49.520 --> 04:55.560
+them? Are we experiencing one massive unified technological failure or... Or are there entirely
+
+04:55.560 --> 05:01.380
+different structural diseases infecting our system simultaneously? Exactly. And that brings us
+
+05:01.380 --> 05:06.140
+right back to the 87-second delay on the smartphone in the second half of the dream.
+
+05:06.140 --> 05:12.340
+We have the physical obstruction of the abandoned piers. And then we transition to this really
+
+05:12.340 --> 05:18.220
+aggressive digital obstruction. Right. But you know, I have to stop here and challenge the premise of
+
+05:18.220 --> 05:24.220
+why this specific digital timer is framed as a structural nightmare. Okay, go for it. Because if I
+
+05:24.220 --> 05:28.980
+look at my own life, or if you, the listener, look at your daily internet usage, paying for a service
+
+05:28.980 --> 05:33.900
+with ad time is just, well, it's the standard weather of the digital age, right? It's everywhere, yeah.
+
+05:33.900 --> 05:38.700
+I watch a 15-second commercial to watch a cooking video. I wait five seconds to skip an ad on a
+
+05:38.700 --> 05:43.660
+platform. If the dreamer didn't pay for the communication app, isn't the advertiser just
+
+05:43.660 --> 05:49.660
+subsidizing the phone call? How is an 87-second wait a profound structural failure rather than just
+
+05:49.660 --> 05:55.260
+a slightly annoying trade? That is the pivotal distinction. If we treat it as a mere trade,
+
+05:55.260 --> 06:02.140
+we miss Flyxion's diagnosis entirely. To explain why it is not just a trade, the paper introduces
+
+06:02.140 --> 06:06.540
+this concept called the capture of function. Capture of function. Okay.
+
+06:06.540 --> 06:11.980
+It requires us to look at the asymmetry of the arrangement. Because, you know, in a normal trade,
+
+06:12.540 --> 06:15.660
+you give something up to acquire something you do not currently possess.
+
+06:16.860 --> 06:19.900
+But in this dream scenario, and in much of our digital lives,
+
+06:20.540 --> 06:23.980
+the toll is being placed on a function you already hold.
+
+06:23.980 --> 06:28.860
+Wait, I already hold the ability to call my family. I mean, I own the physical phone. Sure.
+
+06:28.860 --> 06:34.780
+Exactly. You own the hardware. You purchase the device whose entire foundational premise
+
+06:34.780 --> 06:40.060
+is peer-to-peer communication. You hold the asset. Okay. I see where this is going.
+
+06:40.060 --> 06:44.940
+But a third party has stepped into the space between your intention and your device's capacity,
+
+06:44.940 --> 06:50.380
+and they have placed a claim on your attention. They are acting as a toll collector on a bridge
+
+06:50.380 --> 06:57.020
+you already own. Oh, wow. And the asymmetry becomes toxic when you realize that this third party,
+
+06:57.020 --> 07:01.420
+the advertiser, is completely, fundamentally indifferent to the activity you are trying
+
+07:01.420 --> 07:06.540
+to complete. They don't care if I ever actually reach my relatives. They do not care at all.
+
+07:06.540 --> 07:10.860
+I mean, the 87-second wait does not improve the audio quality of your phone call, right?
+
+07:10.860 --> 07:14.940
+Nope, not at all. It doesn't strengthen the network connection. It doesn't facilitate your
+
+07:14.940 --> 07:21.260
+ultimate end in any way whatsoever. It is a pure, unadulterated extraction of your time and attention
+
+07:21.260 --> 07:25.740
+by an entity that has zero stake in whether you cross the river or die on the shore. Okay,
+
+07:25.740 --> 07:30.380
+well, when you put it like that, it sounds incredibly hostile. It's not a trade. It's
+
+07:30.380 --> 07:36.300
+practically a hostage situation. The advertiser is holding my own tool hostage until I pay a ransom
+
+07:36.300 --> 07:42.220
+of 87 seconds of my life. And Flyxion points out the most insidious psychological implication
+
+07:42.220 --> 07:48.540
+of this capture of function. We don't usually experience it as a hostage situation. We experience
+
+07:48.540 --> 07:54.220
+it as a natural property of the world. What do you mean by a natural property of the world? Like,
+
+07:54.220 --> 08:00.380
+like gravity? Precisely like gravity. Or the weather. When it rains, you don't scream at the sky asking
+
+08:00.380 --> 08:04.700
+who designed the rain and what their profit margins are. You just put up an umbrella. Right.
+
+08:05.260 --> 08:09.820
+When you encounter a timer on a digital application, you don't pause to interrogate the structural
+
+08:09.820 --> 08:14.860
+incentives of the corporation that engineered that specific friction. You just stare blankly at
+
+08:14.860 --> 08:18.380
+the screen and wait. Or you close the app and try another one. You adapt.
+
+08:18.380 --> 08:24.540
+We just adapt to the terrible digital weather. Exactly. And Flyxion argues that because our
+
+08:24.540 --> 08:29.420
+psychological reflex is to adapt rather than to challenge the systemic arrangement,
+
+08:30.060 --> 08:35.740
+this capture of function becomes completely normalized and becomes invisible. The friction
+
+08:35.740 --> 08:40.860
+becomes the landscape. We stand on the abandoned pier and we don't ask who abandoned it. We just assume,
+
+08:40.860 --> 08:46.540
+well, I guess this is what piers look like now. Exactly. But if we want to stop just accepting the
+
+08:46.540 --> 08:51.500
+weather, we need to understand the mechanics of the atmosphere. And Flyxion doesn't just complain
+
+08:51.500 --> 08:56.380
+about these obstructions. The paper builds a highly specific framework to analyze them.
+
+08:56.380 --> 09:01.580
+Yes, the paper is rigorous about its vocabulary. To understand how these breakdowns happen,
+
+09:01.580 --> 09:06.620
+Flyxion requires us to internalize three foundational definitions. Okay, let's go through them.
+
+09:06.620 --> 09:11.500
+The first is the mediating system. This is defined as any instrument, institution,
+
+09:11.500 --> 09:17.420
+or procedure that is interposed between a person and their desired end. The individual cannot reach
+
+09:17.420 --> 09:21.820
+the goal directly. They must pass through the system. But let me make sure I have this mapped
+
+09:21.820 --> 09:28.780
+correctly. So the smartphone is a mediating system between me and my relatives. Yes. A university is
+
+09:28.780 --> 09:34.540
+a mediating system between a student and a body of professional knowledge. A social media algorithm
+
+09:34.540 --> 09:39.580
+is a mediating system between a writer and their audience. The ferry in the dream is a mediating
+
+09:39.580 --> 09:45.500
+system between the two riverbanks. Okay, got it. The mediating system is the vehicle. So what is the
+
+09:45.500 --> 09:51.900
+second definition? The second definition is usable passage. This is the ideal state. Usable passage
+
+09:51.900 --> 09:58.140
+exists when a person who is entitled to reach an end through a mediating system can actually do so.
+
+09:58.140 --> 10:03.580
+Seems straightforward. But there are strict conditions. They must be able to reach it at a cost
+
+10:03.580 --> 10:09.340
+that is proportionate to the goal. And most importantly, they must be able to reach it without the end goal
+
+10:09.340 --> 10:14.060
+being fundamentally altered along the way. I want to test that condition, actually, because
+
+10:14.060 --> 10:19.660
+altered along the way is a really interesting phrase. If I want to read a news article and the
+
+10:19.660 --> 10:25.500
+mediating system requires me to close three pop-up ads and, I don't know, enter my email address,
+
+10:26.140 --> 10:31.980
+I might still eventually read the article. Has my end goal been altered or was the cost just
+
+10:31.980 --> 10:37.820
+disproportionate? It's a great question. Flyxion would likely argue that in that specific case,
+
+10:38.380 --> 10:44.780
+the cost might be disproportionate to the value of a single article, which degrades the usable passage.
+
+10:44.780 --> 10:51.100
+But the end itself, reading the text, remains intact, assuming you eventually get to read the whole thing.
+
+10:51.100 --> 10:56.060
+Okay, so the passage is heavily taxed, but maybe not entirely destroyed.
+
+10:56.060 --> 11:00.380
+Right. However, the destruction of passage brings us directly to the third,
+
+11:01.180 --> 11:05.420
+and really the most vital definition in the paper, displacement of purpose.
+
+11:05.420 --> 11:09.420
+Displacement of purpose? This sounds like the abandoned piers.
+
+11:09.420 --> 11:13.020
+It is the exact mechanism that creates the abandoned piers.
+
+11:14.060 --> 11:18.540
+Displacement of purpose occurs when a mediating system's metrics,
+
+11:18.540 --> 11:21.260
+the measurements we use to determine if the system is successful,
+
+11:21.980 --> 11:26.300
+can be completely satisfied without the actual end goal being served at all.
+
+11:26.300 --> 11:27.100
+Oh, man.
+
+11:27.100 --> 11:32.540
+Yeah. When this separation occurs, the system's resources and the behavior of everyone operating
+
+11:32.540 --> 11:37.980
+within it reorganize themselves exclusively around hitting the metrics, leaving the original
+
+11:37.980 --> 11:42.540
+purpose to just wither and die. So the system looks like it's working on paper because all the
+
+11:42.540 --> 11:47.180
+dashboards are green and the numbers are going up, but the actual human reason the system was built
+
+11:47.180 --> 11:53.260
+is being completely ignored. Precisely. And Flyxion grounds this concept in decades of institutional
+
+11:53.260 --> 11:58.540
+study proving this isn't just some new side effect of Silicon Valley. They cite the sociologist
+
+11:58.540 --> 12:03.820
+Donald Campbell, who famously observed that the more any quantitative social indicator is used
+
+12:03.820 --> 12:07.980
+for social decision-making, the more subject it will be to corruption pressures.
+
+12:07.980 --> 12:09.500
+Right. It gets gamed.
+
+12:09.500 --> 12:14.860
+Exactly. And the more apt it will be to distort and corrupt the social processes it is intended to monitor.
+
+12:14.860 --> 12:16.940
+The measurement corrupts the thing being measured.
+
+12:16.940 --> 12:22.700
+Yes. And Flyxion pairs Campbell with Marilyn Strathern's famous distillation of what economists
+
+12:22.700 --> 12:28.620
+call Goodhart's Law. Strathern phrased it perfectly. When a measure becomes a target,
+
+12:28.620 --> 12:34.140
+it ceases to be a good measure. When a measure becomes a target, it ceases to be a good measure.
+
+12:35.180 --> 12:39.900
+That is a sentence you could spend a week unpacking. Let's try to apply that to the physical
+
+12:39.900 --> 12:45.900
+world to make it concrete. Let's do it. Okay. So if a factory's original purpose is to build safe cars,
+
+12:46.540 --> 12:52.380
+the measure of success might be how many cars pass the safety inspection. But if the factory manager's
+
+12:52.380 --> 12:58.860
+bonus is suddenly tied strictly to the number of cars passing inspection, that measure has just become
+
+12:58.860 --> 13:04.860
+a target. Exactly. And the moment it becomes a target, the behavior of the factory changes entirely.
+
+13:04.860 --> 13:11.180
+Right. The workers might start hiding defects, or the inspectors might lower their standards just to
+
+13:11.180 --> 13:16.940
+keep the numbers up. The dashboard shows a record number of cars passing, so the metric is satisfied.
+
+13:17.500 --> 13:21.980
+But the original purpose, putting safe cars on the road, has been completely displaced.
+
+13:21.980 --> 13:25.180
+And that is exactly what happened to the piers in the traveler's dream.
+
+13:25.980 --> 13:30.700
+The physical structure of the pier is the measure. It's the metric. In a healthy system,
+
+13:30.700 --> 13:35.500
+a pier indicates a working ferry. But over time, the system reorganized itself.
+
+13:36.300 --> 13:40.460
+Maybe maintaining the look of the pier secured municipal funding or, you know,
+
+13:40.460 --> 13:45.740
+satisfied some bureaucratic checklist? Yes. The aesthetic of the pier became the target.
+
+13:45.740 --> 13:51.340
+The metric was satisfied. Look, we have a waterfront facility. But the usable passage across the river
+
+13:51.340 --> 13:59.420
+was entirely displaced. A displaced system can retain the complete outward appearance of a functioning one,
+
+13:59.420 --> 14:03.740
+which is what makes it so hard to diagnose. Which means we are walking around in a world filled
+
+14:03.740 --> 14:08.620
+with systems that look like they work, but structurally cannot deliver us to our destination.
+
+14:08.620 --> 14:14.060
+And Flyxion synthesizes this framework to something much more foundational than a smartphone app,
+
+14:14.060 --> 14:18.700
+or a literal river crossing. Yes. The paper pivots to dissect one of the most
+
+14:18.700 --> 14:25.180
+critical mediating systems in modern society, higher education. Moving from the literal obstruction of a
+
+14:25.180 --> 14:29.660
+dream to the systemic obstruction of knowledge and social mobility. Exactly.
+
+14:29.660 --> 14:36.380
+Flyxion synthesizes a powerful historical critique to show how the university system has fallen victim
+
+14:36.380 --> 14:41.900
+to this exact displacement of purpose. The university is the mediating system.
+
+14:41.900 --> 14:47.260
+And the usable passage is supposed to be the transfer of deep knowledge or the development of a
+
+14:47.260 --> 14:53.580
+student's critical capacity. But the paper brings in the sociologist Randall Collins to suggest that this
+
+14:53.580 --> 14:59.500
+passage has been fundamentally altered. Collins argued decades ago that the expansion of educational
+
+14:59.500 --> 15:04.300
+credentials doesn't actually reflect a sudden increase in the skill level required to perform
+
+15:04.300 --> 15:11.100
+modern jobs. Really? Yeah. Instead, educational credentials function primarily as markers of membership
+
+15:11.100 --> 15:17.340
+in specific status groups. The degree is a social filter, not a pure measure of technical capacity.
+
+15:17.340 --> 15:23.980
+So employers require a bachelor's degree for an entry-level office job, not because the job requires the
+
+15:23.980 --> 15:30.220
+specific knowledge gained in a four-year sociology or biology program, but because having the degree
+
+15:30.220 --> 15:35.820
+proves you successfully navigated the institutional maze. It proves you belong to the correct social
+
+15:35.820 --> 15:43.260
+tier. That is Collins' argument. And Flyxion layers this with the critique of Ivan Illich, who argued that
+
+15:43.260 --> 15:48.700
+institutionalized schooling actively trained citizens to confuse the administrative process of being
+
+15:48.700 --> 15:55.900
+taught with the internal substantive experience of actual learning. We mistake the diploma, the metric,
+
+15:55.900 --> 16:04.380
+for the capacity, the purpose. Wow. So if the diploma is the metric and gaining the diploma becomes the
+
+16:04.380 --> 16:09.820
+absolute target for the student, because it's the only way they can get a job, Strathern's quote kicks in,
+
+16:09.820 --> 16:15.740
+when a measure becomes a target, it ceases to be a good measure. It's all connected. The entire university
+
+16:15.740 --> 16:20.780
+system reorganizes itself around the production of credentials rather than the cultivation of
+
+16:20.780 --> 16:27.260
+intellect. Exactly. The purpose is displaced. The university becomes an abandoned pier. It looks like a
+
+16:27.260 --> 16:33.900
+place of learning. It has the architecture of learning, but the internal incentive structure is entirely
+
+16:33.900 --> 16:41.260
+transactional. That is heavy. And Flyxion uses this historical lens to examine a very volatile
+
+16:41.260 --> 16:49.020
+contemporary crisis. The paper heavily references a public post made in December of 2026 by an academic
+
+16:49.020 --> 16:56.780
+named Taner Edis. I found the inclusion of Taner Edis' post fascinating because Edis paints a remarkably
+
+16:56.780 --> 17:01.900
+bleak, almost dystopian picture of what generative AI is doing to the modern college classroom.
+
+17:01.900 --> 17:08.780
+Edis' assessment is severe. He observes a landscape where a massive portion of the student body has
+
+17:08.780 --> 17:13.900
+become utterly dependent on AI tools to generate their coursework. Yeah. He describes students who
+
+17:13.900 --> 17:19.660
+view the actual friction of learning as an unfair burden. Concurrently, he describes a faculty that has
+
+17:19.660 --> 17:27.660
+been beaten down by careerist pressures, reduced to acting as mere curators of prompts, grading machine-generated
+
+17:27.660 --> 17:33.340
+essays with machine-generated rubrics. It sounds like a closed-loop system of complete intellectual
+
+17:33.340 --> 17:37.980
+hollow-out. I mean, the machine writes the paper, the machine grades the paper, the university collects
+
+17:37.980 --> 17:42.620
+the tuition, and the student gets the credential. No human being actually had a thought during the
+
+17:42.620 --> 17:47.580
+entire process. That is the bleakest version of it, yes. But I have to push back on Edis here because
+
+17:47.580 --> 17:53.100
+that sounds overly cynical to me. I refuse to believe that every single student is just a hollow
+
+17:53.100 --> 17:58.300
+credential hunter or that no professors care about teaching anymore. There are still people who love
+
+17:58.300 --> 18:04.940
+their subjects. And that is a vital pushback. It is crucial to state clearly to you, the listener,
+
+18:05.500 --> 18:11.100
+that in exploring this deep dive, we're not taking a side on whether Taner Edis' population-level
+
+18:11.100 --> 18:17.020
+generalization is the absolute unvarnished truth of every university on earth. Right, right.
+
+18:17.020 --> 18:24.540
+We are not endorsing a blanket condemnation of students or faculty. Flyxion includes Edis' post not
+
+18:24.540 --> 18:29.740
+to declare that all students are frauds, but to diagnose the incentive structures that make Edis'
+
+18:29.740 --> 18:36.540
+observations structurally logical. Okay, walk me through that. How does the incentive structure
+
+18:36.540 --> 18:42.620
+explain the AI explosion without just blaming the students' morals? It goes back to displacement of
+
+18:42.620 --> 18:48.620
+purpose. Flyxion's argument is that artificial intelligence did not cause the rot in higher
+
+18:48.620 --> 18:54.940
+education. It merely exposed a rot that was already fully mature. Oh, interesting. Yeah. If the
+
+18:54.940 --> 19:01.020
+systemic reality, driven by employers and economic pressure, is that students must obtain a credential
+
+19:01.020 --> 19:06.140
+simply to survive in the professional class, then the student's rational goal is to acquire that
+
+19:06.140 --> 19:09.980
+credential with the least amount of friction possible. Because the system has told them the learning
+
+19:09.980 --> 19:15.500
+isn't the point, the piece of paper is the point. Exactly. And on the other side, if faculty are
+
+19:15.500 --> 19:20.620
+trapped in a careerist system where they're rewarded for publishing output and securing grants,
+
+19:21.260 --> 19:28.140
+rather than for the slow, unglamorous work of mentoring undergraduates... Their rational response is
+
+19:28.140 --> 19:33.660
+to minimize the time spent on grading and curriculum design. Precisely. So the environment is already
+
+19:33.660 --> 19:39.500
+perfectly primed for a tool that eliminates the friction of writing and grading. If the primary
+
+19:39.500 --> 19:44.620
+reward of the system is given for repackaging conventional wisdom in a recognizable format,
+
+19:45.260 --> 19:50.460
+which is often what a standard undergraduate essay is, then the rewards for doing so with minimal
+
+19:50.460 --> 19:56.700
+effort are astronomical. It's just efficiency at that point. A generative AI tool is simply a highly
+
+19:56.700 --> 20:03.420
+efficient engine for satisfying a displaced metric. The widespread adoption of the tool isn't the sudden,
+
+20:03.420 --> 20:08.620
+unique moral failing of an entire generation. It is the perfectly rational response to an
+
+20:08.620 --> 20:13.420
+institution that has abandoned its original purpose in favor of credential production.
+
+20:13.420 --> 20:18.540
+So the pier is abandoned, so people are just building plastic boats to pretend like that they're
+
+20:18.540 --> 20:24.540
+crossing a river. That's a great way to put it. But this leads to a massive philosophical collision.
+
+20:24.540 --> 20:30.780
+Because if a student or a professional or anyone uses an AI tool to generate a document, the immediate
+
+20:30.780 --> 20:36.780
+societal accusation is that they have outsourced their intellect. They cheated. They are no longer the
+
+20:36.780 --> 20:41.740
+author of the work. But Flyxion completely rejects this premise, don't they?
+
+20:41.740 --> 20:46.140
+They do. And this is where the paper introduces its fourth definition,
+
+20:46.140 --> 20:49.020
+which is arguably the most intellectually demanding part of the text,
+
+20:49.660 --> 20:53.020
+person-dependent authorship. Okay, let's dig into this.
+
+20:53.900 --> 20:59.500
+Flyxion recognizes that the standard societal complaint assumes that authorship is fundamentally
+
+20:59.500 --> 21:03.340
+defined as the raw, mechanical production of sequential sentences.
+
+21:03.340 --> 21:09.980
+Right. The logic goes, if the human typed 100 words, they are 100% the author. If a machine spit
+
+21:09.980 --> 21:15.020
+out 50 words, the human's authorship is diluted by 50%. It's a volume game.
+
+21:15.020 --> 21:21.580
+But Flyxion argues that treating authorship as a mere volume metric is a deep misunderstanding of human
+
+21:21.580 --> 21:29.100
+intellect. Under definition four, a work exhibits person-dependent authorship, not based on who typed the
+
+21:29.100 --> 21:35.660
+verbs, but based on a much deeper architecture of responsibility. Responsibility. How does the
+
+21:35.660 --> 21:41.180
+paper define that in practice? A work has person-dependent authorship when a specific
+
+21:41.180 --> 21:46.860
+human being's contributions to the questions being posed, the conceptual development of the ideas,
+
+21:47.420 --> 21:53.660
+the selection of which arguments to pursue, and the rigorous revision of the output materially
+
+21:53.660 --> 21:56.940
+explain the final content. So it's about the oversight.
+
+21:56.940 --> 22:01.820
+It's about taking complete, irreducible responsibility for the finished text,
+
+22:01.820 --> 22:04.540
+regardless of the tools utilized in its drafting.
+
+22:04.540 --> 22:08.380
+I really need to chew on this because it radically shifts how we judge work.
+
+22:08.380 --> 22:10.940
+Let me propose a scenario to test this definition.
+
+22:10.940 --> 22:12.380
+Okay. Let's hear it.
+
+22:12.380 --> 22:17.900
+Suppose I am an architect. I've spent 20 years studying structural engineering, urban design,
+
+22:17.900 --> 22:23.100
+material science, all of it. I have a deeply formed philosophy about how a building should
+
+22:23.100 --> 22:28.460
+interact with a city block. One day, instead of drafting a blueprint by hand, I feed all my
+
+22:28.460 --> 22:33.980
+specific constraints, my philosophical parameters, and my mathematical requirements into an advanced
+
+22:33.980 --> 22:39.980
+AI modeling software. It generates a blueprint. Am I the author of that building?
+
+22:39.980 --> 22:46.700
+Under Flyxion's framework, absolutely, yes. And here is why. Your capacity to pose the correct
+
+22:46.700 --> 22:51.820
+constraints, your ability to evaluate whether the machine's output actually achieves the
+
+22:51.820 --> 22:56.700
+structural and aesthetic goals, and your willingness to stake your professional reputation on the
+
+22:56.700 --> 23:02.060
+safety of that design, all stem from an intellectual trajectory that predates the tool entirely.
+
+23:02.060 --> 23:07.580
+Right. The machine didn't invent my 20 years of architectural philosophy. It just executed a
+
+23:07.580 --> 23:13.740
+task within the boundaries I set. Exactly. You are exercising your deeply developed capacity
+
+23:13.740 --> 23:18.540
+through the tool. The paper points out that a scholar might have studied a historical niche
+
+23:18.540 --> 23:24.940
+diligently for decades. If they use a generative system to help synthesize their notes into a draft,
+
+23:24.940 --> 23:29.740
+the system does not magically explain their entire intellectual history. No, it couldn't.
+
+23:29.740 --> 23:36.700
+Their ability to reject a bad hallucination from the AI, to refine the tone, to insist on a specific
+
+23:36.700 --> 23:42.780
+theoretical angle, that all belongs to the person. This reminds me of how musicians use synthesizers
+
+23:42.780 --> 23:48.460
+or sampling. The machine is generating the literal sound wave, but the producer is making the choices
+
+23:48.460 --> 23:54.620
+about tempo, pitch, and arrangement. We don't say a producer isn't a musician just because they didn't
+
+23:54.620 --> 23:58.540
+manually pluck a guitar string. That is a highly functional analogy.
+
+23:58.540 --> 24:03.740
+The tool might be indispensable in helping the creator discover a new sequence, just as a
+
+24:03.740 --> 24:09.260
+microscope is indispensable to a biologist. But claiming that someone has outsourced their
+
+24:09.260 --> 24:14.780
+intellect merely because they introduced a new tool into their workflow is what Flyxion identifies
+
+24:14.780 --> 24:18.460
+as an error of substitution. Error of substitution.
+
+24:18.460 --> 24:25.260
+Yeah. We are substituting our generalized anxiety about a technology for a rigorous inquiry into the
+
+24:25.260 --> 24:30.380
+actual history of a person's work. But wait, if we can no longer define authorship by this simple
+
+24:30.380 --> 24:35.100
+metric of did your fingers type every single letter? How in the world are we supposed to judge the
+
+24:35.100 --> 24:40.780
+provenance of anything we see online? It becomes much harder. Yeah. If I read a brilliant essay and I know
+
+24:40.780 --> 24:47.260
+AI exists, how do I know if I'm reading the work of a 20-year scholar using a tool or a complete novice who just
+
+24:47.260 --> 24:53.980
+typed write a smart essay into a prompt box? That anxiety is exactly what Flyxion addresses next.
+
+24:53.980 --> 24:59.100
+The crisis of provenance. How do we know where something came from? To illustrate the extreme
+
+24:59.100 --> 25:04.620
+difficulty of this, the paper provides a very clean concrete thought experiment regarding a public code
+
+25:04.620 --> 25:10.540
+hosting platform. Yes, the follower count example. Imagine you are browsing a platform where software
+
+25:10.540 --> 25:15.020
+developers share their code. You click on a specific user's public account and you notice something
+
+25:15.020 --> 25:21.500
+jarring. This single account follows an impossibly large number of other users. We are talking tens
+
+25:21.500 --> 25:28.300
+of thousands of accounts. Now, what is the immediate reflexive assumption that almost any modern internet
+
+25:28.300 --> 25:34.940
+user makes when they see that massive number? Automation. 100%. You see 80,000 followed accounts
+
+25:34.940 --> 25:40.380
+and your brain instantly says bot. You assume the user ran a script to auto-follow people to artificially
+
+25:40.380 --> 25:45.180
+inflate their network. It is the most statistically probable assumption. However,
+
+25:46.140 --> 25:53.500
+Flyxion points out a brutal logical reality. It is entirely physically possible that a human being sat at
+
+25:53.500 --> 26:01.660
+their desk for hours on end over a span of several years and manually clicked the follow button on every
+
+26:01.660 --> 26:08.220
+single one of those tens of thousands of accounts. I mean, it would be an incredibly strange way to spend a
+
+26:08.220 --> 26:15.500
+life, but it doesn't violate the laws of physics. It could happen. Exactly. And this introduces a vital
+
+26:15.500 --> 26:23.580
+philosophical concept into the paper, underdetermination. In logic, underdetermination means that the
+
+26:23.580 --> 26:29.580
+observable evidence available to us is insufficient to identify which belief we should hold about it.
+
+26:29.580 --> 26:36.060
+Right. In this specific case, the observable output, the massive number of followers on the screen,
+
+26:36.780 --> 26:42.700
+underdetermines the process that produced it. Meaning the final visual result cannot definitively
+
+26:42.700 --> 26:48.300
+prove the history of how it was made. Yes. Multiple completely different historical processes,
+
+26:48.300 --> 26:54.380
+a five-second bot script, or a five-year human clicking obsession could result in the exact same
+
+26:54.380 --> 27:00.060
+observation on your screen. The scale does not prove the automation. That is wild to think about.
+
+27:00.060 --> 27:06.220
+And conversely, a lack of massive scale does not prove human effort. A bot can be programmed to only
+
+27:06.220 --> 27:12.620
+follow three people a day to look human. So we are completely blind. If the surface of the work can't
+
+27:12.620 --> 27:18.780
+tell us how it was made, we are just guessing. We are guessing. And usually we are guessing badly,
+
+27:18.780 --> 27:24.940
+because we conflate completely different categories of judgment. This brings us to what is arguably the
+
+27:24.940 --> 27:31.820
+operational core of Flyxion's entire paper. Table one. Oh, table one. The author constructs a table to
+
+27:31.820 --> 27:38.780
+explicitly separate three distinct questions that modern society constantly, disastrously,
+
+27:38.780 --> 27:43.820
+merges together when looking at a piece of work. Let's spend some real time excavating this table,
+
+27:43.820 --> 27:48.140
+because if we don't understand these distinctions, we are going to be endlessly manipulated by
+
+27:48.140 --> 27:54.300
+everything we read. What is the first question in table one? The first question is purely historical.
+
+27:54.940 --> 28:00.540
+How was it produced? This is the question of provenance. And according to Flyxion, what actually
+
+28:00.540 --> 28:05.180
+counts as evidence to answer this? Because as we just established, looking at the finished product
+
+28:05.180 --> 28:11.740
+doesn't work. Correct. The text outlines that the only valid evidence for the how includes things
+
+28:11.740 --> 28:18.220
+like timing logs, drafting histories, recorded revision processes, direct testimony from the creator,
+
+28:18.220 --> 28:24.140
+or a reproducible procedural demonstration. You need access to the history of the work,
+
+28:24.140 --> 28:30.300
+not just the surface of the work. So a Google doc with a massive, messy version history of deletions
+
+28:30.300 --> 28:36.700
+and rewrites proves human production, or at least human iteration. Yes. But the crucial part of this
+
+28:36.700 --> 28:42.940
+column in the table is what does not settle the question of production. The paper explicitly states
+
+28:42.940 --> 28:50.060
+that the volume of output, the speed of generation, or the uniformity of the text's surface cannot prove
+
+28:50.060 --> 28:56.700
+how it was made. Underdetermination again. Exactly. A perfectly smooth, highly uniform block of corporate
+
+28:56.700 --> 29:03.100
+text could be the result of a generative AI, or it could be the result of a very meticulous, deeply
+
+29:03.100 --> 29:07.500
+boring human public relations manager. You can't just sniff the text and declare,
+
+29:07.500 --> 29:13.340
+this smells like a machine. Exactly. Which brings us to the second completely separate question in
+
+29:13.340 --> 29:20.220
+table one. Does it contain worthwhile thought? This is where things get really tangled. Because my
+
+29:20.220 --> 29:25.740
+instinct, and I think the instinct of most people is to say, if a machine wrote it, it's not worthwhile.
+
+29:25.740 --> 29:31.420
+But Flyxion says that's a fallacy. It is the ultimate error of substitution. To answer whether
+
+29:31.420 --> 29:36.860
+a thought is worthwhile, the table demands that you look at the soundness of the logical argument,
+
+29:36.860 --> 29:41.900
+the accuracy of the claims being made, and the novelty of the specific question being posed to the
+
+29:41.900 --> 29:46.380
+material. So you actually have to engage with the substance of the ideas. You have to do the
+
+29:46.380 --> 29:50.540
+heavy lifting of thinking. And what does not settle whether a thought is worthwhile?
+
+29:50.540 --> 29:56.540
+The method of production, the stylistic polish, or the identity of the person or system that
+
+29:56.540 --> 30:02.060
+generated it. I want to make sure this is crystal clear. Are you saying that a piece of work could
+
+30:02.060 --> 30:09.260
+be entirely handwritten by a brilliant, well-respected human scholar with zero machine assistance and
+
+30:09.260 --> 30:15.260
+still contain an argument that is completely unsound and worthless? Absolutely. The history of human
+
+30:15.260 --> 30:21.580
+academia is filled with beautifully handcrafted, entirely human-generated nonsense. Fair point.
+
+30:22.140 --> 30:27.260
+And conversely, a piece of work could be heavily assisted or even entirely drafted by a machine.
+
+30:27.980 --> 30:32.380
+But the specific parameters inputted by the human could result in a profoundly careful,
+
+30:33.020 --> 30:37.900
+novel, and structurally sound argument that advances human understanding. This reminds me of something I
+
+30:37.900 --> 30:43.900
+see on professional networking sites constantly. Someone will post a genuinely insightful piece of
+
+30:43.900 --> 30:50.940
+career advice, a real hard-earned lesson about managing team conflict. But because they used an AI
+
+30:50.940 --> 30:56.620
+tool to format the post, and it adds those telltale, slightly overly enthusiastic bullet points and
+
+30:56.620 --> 31:02.700
+specific emojis, the comment section will just dismiss it. Oh, this is AI-generated. Ignore.
+
+31:02.700 --> 31:07.980
+That is the error of substitution playing out in real time. The commenters are substituting the
+
+31:07.980 --> 31:13.820
+answer to question 1, how was it formatted by a machine, for the answer to question 2, is the
+
+31:13.820 --> 31:20.780
+advice structurally sound? They are using a visual signal of production to entirely bypass the labor
+
+31:20.780 --> 31:25.340
+of evaluating the argument. They are saving cognitive calories by just throwing the whole thing in the
+
+31:25.340 --> 31:31.100
+trash. Which brings us to the third and final question in Table 1, which might be the most subjective of
+
+31:31.100 --> 31:38.380
+all. Does it exhibit taste? Taste is the aesthetic dimension. And Flyxion defines the evidence for
+
+31:38.380 --> 31:44.380
+taste as the presence of restraint, a sense of proportion, a tight fit between the form of the work
+
+31:44.380 --> 31:50.380
+and its content, and the deliberate avoidance of mindless repetition. Okay, so a beautifully understated,
+
+31:50.380 --> 31:58.860
+focused essay has taste. A chaotic, rambling, repetitive rant lacks taste. But again, what does not
+
+31:58.860 --> 32:04.300
+settle the question of taste? According to the table, the question of taste is not settled by
+
+32:04.300 --> 32:09.580
+the factual correctness of the content, nor is it settled by the method of production. Wait,
+
+32:09.580 --> 32:16.060
+factual correctness doesn't equal taste? Not at all. It is entirely possible to produce a document that is
+
+32:16.060 --> 32:24.140
+100% factually accurate, rigorously cited, entirely human-made, and yet so completely graceless,
+
+32:24.140 --> 32:29.580
+bloated, and aesthetically unrestrained that it constitutes an offense against taste.
+
+32:29.580 --> 32:35.580
+Just data dumped on a page. Right. Just as a poem could be factually meaningless,
+
+32:35.580 --> 32:40.860
+but possess exquisite taste and proportion. So to synthesize this entire table for the listener,
+
+32:41.660 --> 32:46.860
+answering the question of how a thing was made does not answer the question of whether it is logically
+
+32:46.860 --> 32:52.220
+sound. And answering the question of whether it is logically sound does not answer whether it was
+
+32:52.220 --> 32:57.660
+executed with aesthetic taste. Exactly. Assuming that checking one box automatically checks the other
+
+32:57.660 --> 33:04.700
+two is the trap Flyxion is begging us to avoid. And this error is perhaps most rampant and most culturally
+
+33:04.700 --> 33:12.300
+toxic. When we deal with that third question of taste, which transitions the paper from how we misjudge
+
+33:12.300 --> 33:18.220
+the creation of a work to how we weaponize aesthetics to misjudge the actual human beings
+
+33:18.220 --> 33:22.860
+behind the work. This part of the text feels like it was written about my social media feed this
+
+33:22.860 --> 33:28.460
+morning. Flyxion dives into the contemporary phenomenon of slop. This is a buzzword that is
+
+33:28.460 --> 33:34.220
+everywhere right now. It really is. People use the word slop to describe this tidal wave of grotesque,
+
+33:34.220 --> 33:39.900
+highly repetitive, aesthetically unrestrained media, usually hyper-saturated images or endless
+
+33:39.900 --> 33:45.340
+algorithmic text blocks that just clog up our digital lives. And almost universally the term
+
+33:45.340 --> 33:51.740
+is hurled specifically at machine-assisted output. The cultural implication is clear. This image is
+
+33:51.740 --> 33:57.660
+ugly and bad because a machine made it. But Flyxion pushes back aggressively against this narrative,
+
+33:57.660 --> 34:04.460
+accusing us of profound historical amnesia. How so? The text forces us to remember that human
+
+34:04.460 --> 34:10.220
+beings have been voluntarily producing crude, repetitive, unrestrained, and grotesque imagery
+
+34:10.220 --> 34:16.700
+for centuries, long before generative AI was even a theoretical concept. Right. You don't have to look
+
+34:16.700 --> 34:23.420
+hard to find decades of mass-produced, low-effort human art. Think of the thousands of crudely drawn,
+
+34:23.420 --> 34:29.580
+copy-pasted comic strips in old newspapers, or the MS Paint memes that dominated the early internet.
+
+34:29.580 --> 34:35.900
+Those display the exact same lack of restraint and proportion that the word slop condemns today.
+
+34:35.900 --> 34:41.820
+So by attributing all contemporary digital ugliness entirely to machines, we are essentially
+
+34:41.820 --> 34:47.020
+letting humanity off the hook. We are concealing the continuity of our own behavior. That's a great
+
+34:47.020 --> 34:52.940
+point. The core problem with slop isn't the mere presence of a computational machine in the workflow.
+
+34:52.940 --> 34:58.940
+The problem is a fundamental lack of aesthetic restraint by the human being directing the output. The
+
+34:58.940 --> 35:04.300
+machine is merely acting as an amplifier for a pre-existing human tendency toward the grotesque. The
+
+35:04.300 --> 35:10.220
+human is the one with bad taste. The machine just lets them execute their bad taste a million times faster.
+
+35:11.180 --> 35:16.780
+But Flyxion argues there is a much more dangerous use of these visual conventions than just clogging up the
+
+35:16.780 --> 35:22.300
+internet with ugly pictures. Yes. The real danger is when we use aesthetics to enact what the paper calls
+
+35:23.180 --> 35:28.220
+categorical contempt. This is where the structural friction becomes intensely personal.
+
+35:28.220 --> 35:33.580
+Categorical contempt occurs when we use a visual aesthetic, specifically a disparaging
+
+35:33.580 --> 35:38.940
+caricature, as a substitute for intellectual engagement. How does this work in practice?
+
+35:39.580 --> 35:45.820
+On a daily basis? Consider the ubiquitous visual memes or comparison charts you see online during any
+
+35:45.820 --> 35:51.580
+cultural or political debate. Almost inevitably, one side of the argument is represented by a character
+
+35:51.580 --> 35:57.580
+drawn to look sneering, physically hunched over, or visibly foolish. Oh yeah. The classic internet,
+
+35:58.220 --> 36:05.260
+Chad versus the crying ugly avatar. We see it everywhere. Precisely. The convention works entirely by
+
+36:05.260 --> 36:11.100
+visual characterization. The viewer is invited to settle a complex question of logic, morality, or
+
+36:11.100 --> 36:16.460
+reasoning by merely reacting to an unflattering image of the hypothetical person who holds that view.
+
+36:16.460 --> 36:21.500
+It's emotional manipulation. Right. You see the ugly drawing of the person you disagree with,
+
+36:21.500 --> 36:26.860
+your brain registers aesthetic revulsion, and the meme presents that revulsion to you as if you have
+
+36:26.860 --> 36:31.900
+just successfully engaged in a rigorous logical refutation of their entire worldview. It feels like
+
+36:31.900 --> 36:36.940
+a win. Yeah, you feel like you won a debate, but all you did was look at a cartoon. And when this tactic
+
+36:36.940 --> 36:43.100
+is applied to an entire class of people, for example, deciding that anyone who uses a specific digital tool
+
+36:43.100 --> 36:49.740
+or holds a specific degree is represented by a drooling idiot avatar, the judgment becomes categorical.
+
+36:49.740 --> 36:55.100
+Because it targets the whole group. Right. You never have to examine the individual human beings.
+
+36:55.100 --> 36:59.260
+You never have to read their actual arguments. You just dismiss them entirely based on the visual
+
+36:59.260 --> 37:04.380
+convention. It's the ultimate shortcut, and it completely destroys any usable passage between
+
+37:04.380 --> 37:08.940
+two minds. But what I love about Flyxion's paper is that they don't pretend this is a new internet
+
+37:08.940 --> 37:14.380
+invention. They prove how deeply rooted this tactic is by diving into a major historical precedent.
+
+37:14.380 --> 37:21.100
+Yes, the paper anchors this concept in the 17th century, specifically examining Galileo Galilei's
+
+37:21.100 --> 37:27.580
+seminal 1632 work, Dialogue Concerning the Two Chief World Systems. This is the book that got
+
+37:27.580 --> 37:32.460
+Galileo in massive trouble with the church, right? The one comparing the Earth-centric universe to the
+
+37:32.460 --> 37:38.620
+Sun-centric universe? That is the one. In the dialogue, Galileo structures the text as a conversation
+
+37:38.620 --> 37:45.260
+between three characters. He gives the defense of the geocentric position, the older Aristotelian
+
+37:45.260 --> 37:50.700
+position that Galileo himself was actively trying to dismantle, to a character he deliberately named
+
+37:50.700 --> 37:57.260
+Simplicio. Simplicio. Even if you don't speak Italian, you can hear the root of the insult right in there.
+
+37:58.300 --> 38:04.060
+The text notes that while it is technically an allusion to an ancient 6th century commentator named
+
+38:04.060 --> 38:10.780
+Simplicius. In the context of the Italian dialogue, it undeniably carries the heavy,
+
+38:10.780 --> 38:17.340
+mocking suggestion of simpleton or foolishness. Galileo took the opposing argument and stuffed
+
+38:17.340 --> 38:22.700
+it into the mouth of a character functionally named the Idiot. And Flyxion details the historical
+
+38:22.700 --> 38:28.300
+fallout of this choice, specifically regarding Pope Urban VIII. It is a fascinating piece of history.
+
+38:28.300 --> 38:34.140
+Okay. Urban VIII had actually been somewhat supportive of Galileo early on, but he had
+
+38:34.140 --> 38:40.460
+insisted that Galileo include the church's argument, the argument from divine omnipotence, in the book.
+
+38:41.020 --> 38:47.900
+Galileo did include the Pope's argument, but he had Simplicio deliver it at the very end of the text.
+
+38:47.900 --> 38:55.580
+Wow. He put the Pope's words in the mouth of the simpleton. That is an incredibly dangerous
+
+38:55.580 --> 39:01.740
+aesthetic choice in 1632. It was. Now, Flyxion is very careful to note that historians
+
+39:01.740 --> 39:08.140
+still fiercely debate Galileo's exact intent. Was it a deliberate, calculated insult aimed directly at
+
+39:08.140 --> 39:14.380
+the Pope? Or was it just a clumsy narrative choice by a man who wasn't a great novelist? Hard to say for
+
+39:14.380 --> 39:21.020
+sure. Exactly. And Flyxion states that the historical certainty of Galileo's intent isn't the primary
+
+39:21.020 --> 39:26.540
+point for our purposes anyway. So what is the takeaway if we can't prove he meant it as a direct
+
+39:26.540 --> 39:31.660
+insult? The crucial takeaway is the mechanics of the characterization itself. By framing the
+
+39:31.660 --> 39:37.740
+interlocutor as a simpleton, Galileo provided his readers with an aesthetic shortcut. The
+
+39:37.740 --> 39:43.500
+characterization of an opponent is a timeless weapon. It allows the audience to substitute a feeling of
+
+39:43.500 --> 39:49.660
+superiority over a foolish character for the actual rigorous labor of engaging with the opponent's
+
+39:49.660 --> 39:55.980
+argument on its own merits. It's the 17th century version of drawing your opponent as an ugly internet
+
+39:55.980 --> 40:02.300
+meme. Exactly. The tactic hasn't evolved at all. Only the medium has changed. But this historical
+
+40:02.300 --> 40:07.900
+parallel brings the theoretical framework of the paper crashing directly into the daily life of you,
+
+40:07.900 --> 40:13.340
+the listener. Because let's be honest, the internet is absolutely saturated with questionable
+
+40:13.340 --> 40:19.100
+avatars, AI stylized text, bad faith memes, and endless displacement of purpose. How are you supposed
+
+40:19.100 --> 40:24.220
+to navigate it? You physically cannot investigate the deep historical provenance of every single
+
+40:24.220 --> 40:30.220
+post, article, or video you encounter. You would exhaust yourself in an hour. And Flyxion recognizes
+
+40:30.220 --> 40:35.580
+this practical tension, right? The author does not demand that we achieve perfect investigative purity.
+
+40:35.580 --> 40:41.340
+In fact, Flyxion admits that they themselves might refuse to engage with an online account based purely
+
+40:41.340 --> 40:47.580
+on a superficial signal like an incredibly ugly or unrestrained avatar. It would be entirely hypocritical to
+
+40:47.580 --> 40:52.700
+pretend that we don't all heavily curate our attention. Right. We have to filter the noise
+
+40:52.700 --> 40:58.780
+somehow. So to resolve the tension between the necessity of filtering and the danger of
+
+40:58.780 --> 41:04.540
+categorical contempt, the paper introduces its fifth and final incredibly useful definition,
+
+41:05.340 --> 41:11.980
+proportionate judgment. Definition five, proportionate judgment. This feels like the survival
+
+41:11.980 --> 41:17.500
+guide for the modern internet. Let's break it down. The definition is elegant in its strictness.
+
+41:17.500 --> 41:24.060
+A judgment drawn from a signal is proportionate when the content of your judgment does not exceed
+
+41:24.060 --> 41:30.220
+what the signal directly exhibits. Do not exceed the signal. Right. Let me try an analogy outside of the
+
+41:30.220 --> 41:35.420
+digital world to see if I grasp this. Sure. Let's say I'm walking down the street and up ahead there is a
+
+41:35.420 --> 41:41.100
+massive construction site. Jackhammers, dust, screaming metal. It is incredibly loud and chaotic.
+
+41:41.900 --> 41:47.340
+I decide to cross the street and walk down a different block to avoid it. My decision to avoid
+
+41:47.340 --> 41:53.020
+the construction site is a proportionate judgment. I am judging the direct signal, the severe noise,
+
+41:53.020 --> 41:58.700
+and deciding I do not want that noise in my ears while I walk. That was a perfect application.
+
+41:58.700 --> 42:03.420
+You are curating your auditory environment based purely on the exact evidence presented.
+
+42:03.420 --> 42:09.260
+But if I cross the street and I suddenly declare to myself, those construction workers are terrible
+
+42:09.260 --> 42:13.660
+people, they hate architecture, and the building they are working on is structurally unsound and
+
+42:13.660 --> 42:17.980
+will collapse, I have just made a disproportionate judgment. Exactly.
+
+42:17.980 --> 42:23.180
+The noise of the jackhammer cannot logically prove the structural integrity of the steel
+
+42:23.180 --> 42:28.860
+or the moral character of the worker holding it. I took a signal about volume and extrapolated it
+
+42:28.860 --> 42:33.900
+into a grand theory about reality. The signal cannot carry the weight of that conclusion.
+
+42:35.020 --> 42:40.140
+Apply that back to Flyxion's digital examples. If you are scrolling online and you see an avatar
+
+42:40.140 --> 42:45.660
+that you find grotesque, heavily repetitive, or completely unrestrained, what we might call
+
+42:45.660 --> 42:51.580
+slop, you are perfectly entitled to block that account, mute the user, or just scroll past. That
+
+42:51.580 --> 42:56.460
+refusal of engagement is proportionate. Because I am just curating my visual
+
+42:56.460 --> 43:01.580
+environment. I'm saying I don't want this ugly thing in my eyes. Precisely. It is entirely within
+
+43:01.580 --> 43:07.580
+your discretion to manage your attention. But here is the disproportionate leap, the trap that fuels
+
+43:07.580 --> 43:13.420
+categorical contempt. If you see that exact same ugly avatar and you conclude that the owner of the
+
+43:13.420 --> 43:18.780
+account is inherently unintelligent, malicious, or that their written arguments regarding a specific topic
+
+43:18.780 --> 43:24.540
+are fundamentally unsound, you have violated proportionate judgment. Because an ugly picture
+
+43:24.540 --> 43:30.060
+does not and cannot prove a lack of intellectual capacity. Right. So you are allowed to save your
+
+43:30.060 --> 43:34.380
+time by blocking them. That's a valid defense mechanism. But you cannot parade around claiming
+
+43:34.380 --> 43:40.220
+you have intellectually refuted them. You just chose to look away. And Flyxion makes a very sober point
+
+43:40.220 --> 43:47.180
+here. This refusal of engagement actually comes with a steep internal cost. If you block someone based
+
+43:47.180 --> 43:52.860
+purely on their aesthetic avatar, you permanently foreclose any evidence that might have proven your
+
+43:52.860 --> 43:58.140
+initial impression wrong. Oh, that's true. You seal yourself off. You might be missing out on a
+
+43:58.140 --> 44:03.500
+genuinely brilliant argument or a crucial piece of knowledge simply because the author has terrible
+
+44:03.500 --> 44:08.860
+taste in profile pictures. You are intentionally burning a bridge to save your attention, which might
+
+44:08.860 --> 44:14.380
+be necessary, but you have to own the fact that you burned it. And that cost is carried entirely by the
+
+44:14.380 --> 44:20.540
+person who refuses to engage. The exact same logic applies to reading machine assisted work. If you
+
+44:20.540 --> 44:27.420
+are reading an article and you immediately spot a robotic mathematically regular sentence structure or a
+
+44:27.420 --> 44:33.820
+specific vocabulary word that screams AI generation, you are perfectly within your rights to stop reading.
+
+44:33.820 --> 44:40.300
+You can close the tab. You are managing your time. But if I stop reading and then loudly proclaim
+
+44:40.300 --> 44:45.900
+that the underlying thesis of the article is factually wrong simply because an AI helped draft the sentence,
+
+44:46.460 --> 44:52.300
+I've made the leap. You have made a judgment the signals cannot support. You conflated question one,
+
+44:52.300 --> 44:58.620
+production, with question two, worth. The objection Flyxion is raising throughout this entire paper
+
+44:58.620 --> 45:04.780
+isn't against the necessity of curating your attention. The objection is against moving from a practical
+
+45:04.780 --> 45:11.500
+decision about your attention to a grand unearned claim about the inherent merit of the work or the
+
+45:11.500 --> 45:18.140
+person behind it. That distinction is so vital. It gives us permission to brutally curate our feeds,
+
+45:18.140 --> 45:23.740
+to protect our sanity, without tricking ourselves into believing we are intellectual giants just because
+
+45:23.740 --> 45:29.980
+we blocked someone who used an ugly meme. It forces humility into our filtering process. It really does.
+
+45:29.980 --> 45:38.940
+And honestly, it brings this entire sprawling deep dive full circle. To truly synthesize everything
+
+45:38.940 --> 45:43.740
+we've unpacked, Flyxion actually returns to the dream of the traveler at the very end of the paper.
+
+45:44.140 --> 45:49.820
+Let's go back to the river crossing. Returning to the dream is a masterful way for Flyxion to
+
+45:49.820 --> 45:55.340
+synthesize the three structurally distinct villains that are blocking our passage in the modern world.
+
+45:55.900 --> 46:01.820
+The text decodes the surreal elements of the dream using the precise theoretical framework we've just
+
+46:01.820 --> 46:07.020
+spent the last hour exploring. Right. Let's walk through them. First, the dreamer encounters the
+
+46:07.020 --> 46:12.620
+abandoned piers at the edge of the river. These piers represent our institutions, like the universities
+
+46:12.620 --> 46:19.660
+we discussed or legacy media organizations, where the external measures and metrics persist, but the actual
+
+46:19.660 --> 46:25.260
+purpose has been completely displaced. The architecture of the institution is standing, but the usable
+
+46:25.260 --> 46:31.580
+passage it promised is entirely gone. Next, we have the red car, which the traveler had to abandon at
+
+46:31.580 --> 46:37.340
+the top of the steep hill before making the descent on foot. The red car represents the legacy systems or
+
+46:37.340 --> 46:42.860
+tools that we must eventually have the courage to abandon because they simply no longer serve the
+
+46:42.860 --> 46:47.820
+journey that matters. Sometimes the vehicle that brought you to the hill cannot take you to the water.
+
+46:47.820 --> 46:55.340
+Exactly. And finally, we have the most visceral obstruction, the smartphone timer, the 87 second
+
+46:55.340 --> 47:01.420
+wait imposed by the advertiser just to open an app. This represents the capture of function. The
+
+47:01.420 --> 47:06.700
+tool is in your hand, it is mechanically capable of working, but your passage is held hostage by a
+
+47:06.700 --> 47:12.540
+third party extracting a toll from your attention. Flyxion's ultimate conclusion here is a warning against
+
+47:12.540 --> 47:18.460
+generalization. We absolutely cannot treat these three obstructions as one single monolithic problem.
+
+47:18.460 --> 47:24.860
+They are structurally distinct diseases. We have to treat them differently. Yes. Advertising captures
+
+47:24.860 --> 47:30.700
+your access to a function by forcibly converting your attention into corporate revenue. Credential
+
+47:30.700 --> 47:37.020
+systems like universities condition your access to economic survival by converting recognizable metrics into
+
+47:37.020 --> 47:43.660
+social status. And categorical contempt interrupts your access to another human being's mind by
+
+47:43.660 --> 47:49.820
+converting a superficial visual convention into a final damning verdict. If you treat all of these as
+
+47:49.820 --> 47:56.140
+the exact same problem, if you just vaguely complain about the algorithm or technology or modern life,
+
+47:56.140 --> 48:02.140
+you are going to invite remedies that don't actually fix any of the specific structural failures.
+
+48:02.140 --> 48:08.380
+You cannot regulate an ugly contemptuous meme the way you regulate a monopolistic advertising tool.
+
+48:08.380 --> 48:08.780
+Right.
+
+48:08.780 --> 48:14.780
+You cannot fix a university's displaced metrics by banning a smartphone app. They require entirely
+
+48:14.780 --> 48:19.900
+different diagnostic tools. And this brings us to the profound modern paradox that Flyxion highlights
+
+48:19.900 --> 48:26.140
+so sharply in the conclusion. We are currently living in a historical era equipped with more communication
+
+48:26.140 --> 48:31.820
+devices, more university courses, more digital platforms, and more frictionless channels for
+
+48:31.820 --> 48:35.980
+encountering ideas than at any earlier point in the history of human civilization.
+
+48:35.980 --> 48:37.260
+You have so much stuff.
+
+48:37.260 --> 48:43.260
+We are quite literally drowning in the infrastructure of access. And it is this exact overwhelming
+
+48:43.260 --> 48:48.060
+abundance that makes the displacement of purpose so incredibly difficult to notice.
+
+48:48.060 --> 48:53.180
+Because the sheer volume of stuff provides cover for the rot. Every single time you complain that you
+
+48:53.180 --> 48:59.260
+feel isolated or that you can't reach a genuine intellectual connection, someone can just point to the massive,
+
+48:59.260 --> 49:03.820
+towering pile of smartphones and college degrees and social media networks and say,
+
+49:04.460 --> 49:08.940
+what do you mean you can't connect? Look at all this access. Look at all these piers.
+
+49:08.940 --> 49:12.540
+But the abundance of piers does not mean that any ferries are actually running.
+
+49:12.540 --> 49:18.380
+Exactly. The illusion of infinite access perfectly masks the reality of total obstruction.
+
+49:18.380 --> 49:25.340
+It's a very haunting thought. It is. So as we wrap up this deep dive, I want to issue a very specific
+
+49:25.340 --> 49:30.780
+challenge to you, the listener. It is a practical test. Tomorrow morning when you pick up your phone,
+
+49:31.340 --> 49:37.020
+or when you log into a corporate workflow platform, or when you interact with a massive institution like a
+
+49:37.660 --> 49:43.660
+university or a hospital, I want you to apply Flyxion's specific standard to that mediating system.
+
+49:43.660 --> 49:50.060
+Put it to the test. Do not just accept the digital weather. Ask yourself, can I reach the end this
+
+49:50.060 --> 49:56.940
+tool promises at a cost that is proportionate to my goal without the goal itself being altered along
+
+49:56.940 --> 50:04.060
+the way? If your honest answer is no, then usable passage has failed you. The bridge is broken. And it
+
+50:04.060 --> 50:09.580
+is then up to you to determine if the cause of that failure is institutional abandonment,
+
+50:10.460 --> 50:17.260
+advertiser capture, or a fundamental displacement of purpose. It forces you to actually diagnose
+
+50:17.260 --> 50:23.180
+the problem. Yes. Which leads to a final thought. One that builds directly on the implications of
+
+50:23.180 --> 50:29.980
+Flyxion's work, but extends out into the immediate uncertain future we are all walking into. I'd love to
+
+50:29.980 --> 50:37.580
+hear it. If our digital and physical piers are largely abandoned to advertisers extracting revenue and to
+
+50:37.580 --> 50:44.300
+credential seekers endlessly gaming empty metrics, and if we must constantly deploy strict proportionate
+
+50:44.300 --> 50:49.980
+judgment just to defensively curate our own attention from the flood of contempt and slop,
+
+50:50.620 --> 50:56.460
+does the ultimate responsibility for building a working ferry now bypass these legacy institutions
+
+50:56.460 --> 51:02.300
+entirely? Wow. If the systems designed to carry us have failed, does the heavy burden of finding true
+
+51:02.300 --> 51:09.340
+connection, establishing provenance, and securing deep knowledge now rest squarely and perhaps solely
+
+51:09.340 --> 51:15.260
+on the shoulders of the individual traveler? That is an incredibly heavy question to carry with you,
+
+51:15.260 --> 51:21.660
+but I think it is the exact question this era demands we answer. We want to thank you so much for
+
+51:21.660 --> 51:28.460
+joining us on this deep dive. Take a hard look at the systems around you. Stay rigorously curious. Keep
+
+51:28.460 --> 51:33.820
+questioning the mediating systems in your life, and we will see you next time.
+
