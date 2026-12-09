@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.6em}{0.6em}
+\newcommand{\lead}[1]{\par\noindent\textbf{#1}\ }
+\newenvironment{pull}{\begin{quote}\itshape}{\end{quote}}
+
+\title{The Accounting Traps Secretly Driving Modern Waste\\[0.4em]
+\large Five Insights from the Catalogue of Purple People Eaters}
+\author{}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-2em}
+
+Tech companies make it nearly impossible to replace a dead battery in a handheld device, and a functioning gadget is discarded. Commercial developers leave storefronts empty for years while refusing to lower the rent. Corporate departments and government agencies spend frantically at the end of the fiscal year on items nobody needs. To the average observer these behaviors look like senseless extravagance, corporate greed, or institutional incompetence.
+
+In his December 2026 paper \emph{A Catalogue of Purple People Eaters}, the independent researcher Flyxion argues that these absurdities are not random missteps. They are the logical output of accounting mechanisms that reward resource-heavy activity over sensible alternatives. The paper offers a precise diagnostic, the \emph{purple people eater}, named after a capstone concept in an earlier series on structural waste. A purple people eater is not waste in the casual sense. It is an activity that scores higher on an operative accounting instrument than a feasible alternative, carries a materially greater burden, and delivers little or no additional capability.
+
+\section{Waste Is an Activity the System Rewards}
+
+Ordinary speech labels anything expensive, grand, or frivolous as wasteful. The framework rejects that usage: high expenditure, large physical scale, luxury, or destruction is not enough on its own to qualify an activity. To diagnose a purple people eater, an activity $P$ is set against a feasible alternative $A$ under an accounting boundary $\mathcal{B}$, a valuation rule $\nu$, and a declared burden basis $S_0$, using three quantities.
+
+\lead{Throughput instrument ($\Pi_T$).} The governing metric or ledger that tracks activity.
+
+\lead{Burden ($M$).} The material, energy, or economic cost evaluated on the basis $S_0$.
+
+\lead{Delivered capability ($C$).} The functional utility the activity actually provides.
+
+An activity is a purple people eater relative to $A$ when three conditions hold together:
+\[
+\Pi_T(P;\mathcal{B},\nu)-\Pi_T(A;\mathcal{B},\nu)>0,\qquad
+M(P;S_0)-M(A;S_0)>\mu,\qquad
+C(P)-C(A)\le\varepsilon,
+\]
+where $\mu>0$ is a declared material-difference threshold for burden and $\varepsilon\ge 0$ is the maximum capability tolerance.
+
+In plain terms, the accounting system rewards the choice with the heavier burden, even though the delivered capability is essentially the same. If an activity burdens its sponsor without being rewarded, it is not a purple people eater. It is ordinary inefficiency, and the sponsor's own accounts penalize it.
+
+\begin{pull}
+The classification is easily abused, since extravagance, scale, and apparent frivolity are each compatible with a genuine capability purchase.
+\end{pull}
+
+\section{The Four Admission Gates}
+
+It is tempting to place luxury yachts, lavish weddings, or energy-intensive data centers in the category of structural waste. The catalogue subjects every candidate to four admission gates, and an activity that fails any one of them is excluded.
+
+\lead{Gate 1, feasibility.} The alternative $A$ must be technically, legally, and operationally available within the relevant horizon. Failure identifies a merely imagined substitute.
+
+\lead{Gate 2, capability tolerance.} The difference $C(P)-C(A)$ must not exceed $\varepsilon$. Failure identifies a genuine capability purchase.
+
+\lead{Gate 3, burden threshold.} The difference $M(P)-M(A)$ must exceed $\mu$. Failure identifies a difference too small to support the classification.
+
+\lead{Gate 4, accounting selection.} The operative instrument must in fact score $P$ above $A$. Failure identifies waste that the sponsor's own accounts penalize.
+
+Because of these gates, several obvious targets of public criticism are declined entry. Redundancy in hospital power supplies and aircraft flight systems fails Gate 2, since resilience is a delivered capability and not an excess. A cruise, a wedding, a fireworks display, a data center, or a landscaped resort may be intensive in every resource the series tracks without satisfying the definition, and a luxury good fails Gate 2 where it supplies a function no cheaper good supplies. Replacement of components on a strict maintenance schedule, as in aircraft maintenance, fails Gate 2 because the schedule is the capability. A clumsy practice that costs its sponsor money without increasing throughput fails Gate 4 and belongs to the ordinary study of inefficiency.
+
+\begin{pull}
+A classification that could not exclude anything would not identify a mechanism, and a catalogue that admitted every costly activity would record dislike and nothing else.
+\end{pull}
+
+\section{Manufactured Insufficiency and the Loss of Repair}
+
+Modern devices are hard to repair in part because the business models around them reward replacement. When a complete unit is sold, the transaction registers as revenue, while the materials, energy, and waste of the discarded hardware enter no account that buyer or seller keeps. The catalogue records several mechanisms.
+
+\lead{Merchants of Lack.} The reference state of what counts as adequate is shifted, so that earlier levels of capability feel insufficient and a remedy is bought. Sales score the shift, and the lost adequacy goes unrecorded.
+
+\lead{Foreclosed Repair and Hardware Pairing.} Tools, diagrams, parts, or software authorization are withheld, or replacement parts are serially paired to the original unit so that salvaged or third-party parts disable functions. The replacement sale registers as revenue, and the repair never performed leaves no record.
+
+\lead{Cartridge Chip Lockout.} Printer firmware rejects refilled or third-party cartridges. Consumable sales are recorded in full, and the discarded cartridge shells carry their embodied burden off the ledger.
+
+\lead{Annual Model Replacement and Bundled Hardware Upgrades.} Complete devices or systems are sold where a replacement battery or a single component would restore full performance.
+
+These entries lapse where a real technical barrier exists. A glued assembly may supply a sealing or structural capability that fasteners cannot, and an older hardware platform may be unable to run a critical security update.
+
+\section{Institutional Self-Defeat}
+
+Structural waste is not confined to consumer electronics. It appears in commercial real estate, urban planning, and public finance, where rules and metrics lead decision-makers to act in ways that look absurd from outside.
+
+\lead{Conditioned Emptiness.} Space is held vacant because lowering nominal lease rates would reset the valuation of the whole holding. The valuation metric rewards the vacancy over filling the space at a discount.
+
+\lead{Use-It-or-Lose-It Budget Exhaustion.} Managers spend their remaining allocation at the close of the fiscal year, because the baseline used to set the following year's budget penalizes underspending. Goods and services are chosen for their eligibility and not for their use.
+
+\lead{Zoning-Mandated Parking Minimums.} Codes set a minimum quantity of parking regardless of observed use. Construction volume and code compliance score the surplus, and the land and materials it consumes supply no capability that provision based on demand would lack.
+
+\lead{Duplicated Trenching.} Separate utilities excavate the same road in succession. Each contractor's billing and each permit fee scores a separate opening, and no ledger rewards a joint trench.
+
+In each case individuals respond rationally to local accounting incentives, and the sum is waste at the scale of the system.
+
+\section{From Bastiat's Broken Window to Borrowed Climate}
+
+The catalogue traces its foundation to Fr\'ed\'eric Bastiat's 1850 parable of the broken window. When a pane is broken and replaced, the glazier's payment registers as throughput, the glass, labor, and transport register as burden, and the repaired window supplies the same shelter the intact one already supplied, so that $C(P)-C(A)=0$. The same structure appears in modern cases.
+
+\lead{Borrowed Climate and Lawn Irrigation in Arid Settings.} Water utility revenue and equipment and landscaping contracts register as throughput, while the water carries a burden for which ornamental turf supplies no capability that adapted planting would lack. The entry lapses where the turf serves a recognized function such as a playing surface.
+
+\lead{Snowmaking Beyond the Natural Season.} Water and energy are spent to hold a site in a past state after natural cover has retreated. Lift-ticket and lodging revenue score the season, and the burden is never charged to the activity. The entry lapses where artificial snow only supplements a natural season that would otherwise be viable.
+
+\lead{Needless Miles and Cross-Hauling of Identical Goods.} Goods in the same category are shipped in opposite directions, or carried from distant sources when nearer ones are available. Freight and trade metrics reward the distance, although no capability is added. The entry lapses where the goods differ in a respect that matters to use.
+
+\lead{Courier Delivery of Documents Valid Electronically.} Courier fees score the physical transport of documents that carry the same force in electronic form. Where a governing rule requires an original instrument, the rule itself, and not the courier, is the proper object of the audit.
+
+Measuring economic health through transaction volume alone hides this destruction and the potential it wastes.
+
+\section*{Conclusion}
+
+Structural waste is rarely the result of simple foolishness or isolated greed. It is more often the output of accounting instruments that measure and reward burden over delivered capability. When governance systems, corporate ledgers, and institutional metrics prioritize throughput $\Pi_T$ over capability $C$, they produce structural waste at scale, and applying the four admission gates is the means of separating that pattern from mere extravagance.
+
+\end{document}

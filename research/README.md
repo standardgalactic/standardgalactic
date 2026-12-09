@@ -1,5 +1,11 @@
 # The Architecture of Coarse Grained Projection Systems
 
+[A Catalogue of Purple People Eaters](https://standardgalactic.github.io/standardgalactic/research/purple-people-eaters-catalogue.pdf)
+
+* [The Accounting Traps Secretly Driving Modern Waste](https://standardgalactic.github.io/standardgalactic/research/accounting-traps-summary.pdf) — *Blog Post*
+
+* [Why Our Economy Rewards Structural Waste](https://standardgalactic.github.io/standardgalactic/research/accounting-traps-oscilloscope.html) — *Audio Overview*
+
 [From Field Dynamics to Extractive Systems](https://standardgalactic.github.io/standardgalactic/field_dynamics.pdf)
 
 * [The Physics of Toxic Digital Platforms](https://standardgalactic.github.io/standardgalactic/research/) — *Audio Overview*

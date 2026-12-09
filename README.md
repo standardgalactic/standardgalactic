@@ -88,6 +88,28 @@ Some results could have issues.
 
 # Work in Progress
 
+[Authored Titles](https://standardgalactic.github.io/standardgalactic/authored-titles.pdf)
+
+* [Chronological](https://standardgalactic.github.io/standardgalactic/authored-titles-chronological.pdf)
+
+[The Compositional Keyboard](https://standardgalactic.github.io/research/compositional-keyboard.pdf)
+
+* [Why Your Keyboard Is an Instrument](https://standardgalactic.github.io/research/interfaces.html?track=compositional-keyboard)
+
+[The Filesystem as Lexicon](https://standardgalactic.github.io/research/filesystem-as-lexicon.pdf)
+
+* [The True Cost of a Keystroke](https://standardgalactic.github.io/research/interfaces.html?track=filesystem-as-lexicon)
+
+[A Catalogue of Purple People Eaters](https://standardgalactic.github.io/standardgalactic/research/purple-people-eaters-catalogue.pdf)
+
+* [The Accounting Traps Secretly Driving Modern Waste](https://standardgalactic.github.io/standardgalactic/research/accounting-traps-summary.pdf) — *Blog Post*
+
+* [Why Our Economy Rewards Structural Waste](https://standardgalactic.github.io/standardgalactic/research/accounting-traps-oscilloscope.html) — *Audio Overview*
+
+[Effort as Evidence](https://standardgalactic.github.io/research/Effort-as-Evidence.pdf)
+
+* [How AI Destroyed Proof of Effort](https://standardgalactic.github.io/research/)
+
 [Recognition Without Understanding](https://standardgalactic.github.io/research/recognition-without-understanding.pdf)
 
 * [The Math Behind Internet Cancel Culture](https://standardgalactic.github.io/research/recognition-without-understanding-oscilloscope.html)
@@ -247,15 +269,15 @@ Some results could have issues.
 
 [Evidentiary Authority and the Acceleration of AI](https://standardgalactic.github.io/research/evidentiary-authority.pdf)
 
-* [Why AI Safety Branding Accelerates Risk](https://standardgalactic.github.io/research/?track=1)
+* [Why AI Safety Branding Accelerates Risk](https://standardgalactic.github.io/research/safety.html?track=1)
 
 [Mimesis and Mechanical Coupling in the Bodily Response to Sound](https://standardgalactic.github.io/research/sound-mimesis.pdf)
 
-* [How Sound Waves Physically Force Muscle Tension](https://standardgalactic.github.io/research/?track=2)
+* [How Sound Waves Physically Force Muscle Tension](https://standardgalactic.github.io/research/safety.html?track=2)
 
 [Synchronization and Resource Viability in Stuart-Landau Oscillator Networks](https://standardgalactic.github.io/research/synchronization-monograph.pdf)
 
-* [Why Perfect Synchronization Can Be Fatal](https://standardgalactic.github.io/research/?track=3)
+* [Why Perfect Synchronization Can Be Fatal](https://standardgalactic.github.io/research/safety.html?track=3)
 
 [Unrefusable Prompts](https://standardgalactic.github.io/antivenom/unrefusable-prompts.pdf)
 
