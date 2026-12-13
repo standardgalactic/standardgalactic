@@ -88,9 +88,76 @@ Some results could have issues.
 
 # Work in Progress
 
+[Metaphysical Overdraft](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft.pdf)
+
+* [Why a Convincing Performance Settles Nothing](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft-oscilloscope.html)
+                                                              
+[Context Replacement in Feed Media](https://standardgalactic.github.io/research/context-replacement.pdf)
+
+* [How Digital Feeds Dismantle Your Memory](https://standardgalactic.github.io/research/context-replacement-oscilloscope.html)
+
+[The Privatization of Failure](https://standardgalactic.github.io/antivenom/privatization-of-failure.pdf)
+
+* [Who Pays When Agents Fail](https://standardgalactic.github.io/antivenom/privatization-of-failure-oscilloscope.html)
+
+[The Distributed Conditions of Intelligence](https://standardgalactic.github.io/calculus/distributed-conditions-textbook.pdf)
+
+* [The Mathematical Limits of Generative Models](https://standardgalactic.github.io/calculus/distributed-conditions-oscilloscope.html)
+
+[Quadratic Invariants and Relational Distance](https://standardgalactic.github.io/calculus/Quadratic-Invariants-and-Relational-Distance.pdf)
+
+* [How Pythagoras Links Algorithms to Spacetime](https://standardgalactic.github.io/calculus/quadratic-invariants-oscilloscope.html)
+
+[Generative Abundance](https://standardgalactic.github.io/antivenom/generative-abundance.pdf)
+* [Profit Without the Burden of Proof](https://standardgalactic.github.io/antivenom/generative-abundance-oscilloscope.html)
+
+[The Expropriation of Procedural Knowledge](https://standardgalactic.github.io/research/Expropriation-of-Procedural-Knowledge.pdf)
+
+* [Your Keystrokes Are Training Your Replacement](https://standardgalactic.github.io/research/expropriation-oscilloscope.html)
+
 [Authored Titles](https://standardgalactic.github.io/standardgalactic/authored-titles.pdf)
 
 * [Chronological](https://standardgalactic.github.io/standardgalactic/authored-titles-chronological.pdf)
+
+* [Abstracts](https://standardgalactic.github.io/standardgalactic/authored-titles-abstracts-chronological.pdf)
+
+* [Why Reality Runs on Constant Repair](https://standardgalactic.github.io/standardgalactic/authored-titles-oscilloscope.html) — *Audio Overview*
+
+[Participatory Economies at Scale](https://standardgalactic.github.io/antivenom/economics/participatory-economies-at-scale.pdf)
+
+* [Paying People for Everyday Science](https://standardgalactic.github.io/antivenom/economics/participatory-economies-oscilloscope.html)
+
+[The Unfinished Commodity](https://standardgalactic.github.io/operating-systems/unfinished-commodity/unfinished-commodity.pdf)
+
+* [How Flat-Pack Furniture Offloads Unpaid Labor](https://standardgalactic.github.io/operating-systems/unfinished-commodity/)
+
+[The Attrition of Human Capability](https://standardgalactic.github.io/research/attrition-of-human-capability.pdf)
+
+* [Nobody Trusts a Signal Anyone Can Fake](https://standardgalactic.github.io/research/attrition-of-human-capability-oscilloscope.html)
+
+[The Counterfeiting of Participation](https://standardgalactic.github.io/research/counterfeiting-of-participation.pdf)
+
+* [How Fake Developers Forged GitHub History](https://standardgalactic.github.io/research/counterfeiting-of-participation-oscilloscope.html)
+
+[Partial Evaluation Without Semantic Guarantees](https://standardgalactic.github.io/admissibility-lab/partial-evaluation-without-semantic-guarantees.pdf)
+
+* [The Hidden Cost of Code Verification](https://standardgalactic.github.io/admissibility-lab/partial-evaluation-oscilloscope.html)
+
+[Commercial Attenuation of Material Utility](https://standardgalactic.github.io/research/commercial-attenuation-of-material-utility.pdf)
+
+* [How Supermarkets Shrink Food Without Lowering Prices](https://standardgalactic.github.io/research/commercial-attenuation-oscilloscope.html)
+
+[Conversion Pathways in Food Systems](https://standardgalactic.github.io/research/conversion-pathways-in-food-systems.pdf)
+
+* [Why Nutrition Labels Ignore Food Physics](https://standardgalactic.github.io/research/conversion-pathways-oscilloscope.html)
+
+[The Preservation of Heterogeneity](https://standardgalactic.github.io/research/preservation-of-heterogeneity.pdf)
+
+* [Why Redundancy Fails and Degeneracy Survives](https://standardgalactic.github.io/research/preservation-of-heterogeneity-oscilloscope.html)
+
+[Relationally Preservative Compression](https://standardgalactic.github.io/research/relationally-preservative-compression.pdf)
+
+* [When More Variety Means Less Meaning](https://standardgalactic.github.io/research/relationally-preservative-compression-oscilloscope.html)
 
 [The Compositional Keyboard](https://standardgalactic.github.io/research/compositional-keyboard.pdf)
 
@@ -1095,7 +1162,17 @@ Admissibility Manifolds, Projection Geometry, and the Emergence of Observable Ph
 [Activation Manifolds as Admissibility Fields](https://standardgalactic.github.io/playfloor/working/admissibility_fields.pdf)
 
 * [The Topography of Possibility](https://standardgalactic.github.io/playfloor/working/The_Topography_of_Possibility.pdf)
+-->
 
+[The Mantle](https://standardgalactic.github.io/playfloor/working/The-Mantle.pdf) — *Screenplay*
+
+* [Partial Sight and Settled Accounts](https://standardgalactic.github.io/playfloor/working/Partial-Sight-and-Settled-Accounts.pdf) — *Literary Analysis*
+
+* [The Seamless Robe](https://standardgalactic.github.io/playfloor/working/The_Seamless_Robe.pdf) — *Comic*
+
+* [How Partial Evidence Becomes Historical Certainty](https://standardgalactic.github.io/playfloor/working/the-mantle-oscilloscope.html) — *Audio Overview*
+
+<!--
 * [The Cloak](https://standardgalactic.github.io/playfloor/working/the-cloak.pdf) — *Graphic Novel* — *Incomplete*
 
 * [The Geometry of Escape](https://standardgalactic.github.io/playfloor/working/The_Geometry_of_Escape.pdf) — *Notes*
@@ -1363,6 +1440,10 @@ A cosmology in which matter, galaxies, stars, life, and other complex structures
 [Intelligence as Structural Compression](https://standardgalactic.github.io/alphabet/essay/intelligence-as-structural-compression.pdf)
 
 * [Redundancy Versus Resilience in Complex Systems](https://standardgalactic.github.io/alphabet/essay/)
+
+[The Non-Identifiability of Textual Identity](https://standardgalactic.github.io/research/Non-Identifiability-of-Textual-Identity.pdf)
+
+* [When Tiny Watermarks Break Plagiarism Scores](https://standardgalactic.github.io/research/non-identifiability-oscilloscope.html)
 
 [Computational Obstruction](https://standardgalactic.github.io/laboratory/computational-obstruction.pdf)
 
@@ -1687,6 +1768,10 @@ An exploration of difficulty, abstraction, and intelligence that treats cognitio
 [Stone Piano Theory](https://standardgalactic.github.io/calculus/stone_piano.pdf)
 
 # Ecological Models
+
+[The Conditions of Capacity](https://standardgalactic.github.io/ecological-models/The-Conditions-of-Capacity.pdf)
+
+* [How Many Humans Can Earth Support?](https://standardgalactic.github.io/ecological-models/conditions-of-capacity-oscilloscope.html)
 
 [Long-Horizon Simulations](https://standardgalactic.github.io/ecological-models/) 
  — *Incomplete*
