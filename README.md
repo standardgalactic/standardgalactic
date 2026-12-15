@@ -30,7 +30,6 @@ And [Typing Tutor](https://standardgalactic.github.io/typing-tutor.html)
 [Memory Game](https://standardgalactic.github.io/userspace/)
 
 <!--
-[![committers.top badge](https://user-badge.committers.top/canada/standardgalactic.svg)](https://user-badge.committers.top/canada/standardgalactic)
 -->
 Introducing [Spherepop](https://standardgalactic.github.io/spherepop/), a 3D Programming Language.
 
