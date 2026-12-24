@@ -88,6 +88,8 @@ Some results could have issues.
 
 # Work in Progress
 
+[Predictive States in Language Models](https://standardgalactic.github.io/calculus/predictive-states-in-language-models.pdf)
+
 [Metaphysical Overdraft](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft.pdf)
 
 * [Why a Convincing Performance Settles Nothing](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft-oscilloscope.html)
