@@ -88,6 +88,26 @@ Some results could have issues.
 
 # Work in Progress
 
+[Flourishing Under Antagonism](https://standardgalactic.github.io/antivenom/rhetoric/Flourishing-Under-Antagonism.pdf)
+
+* [Why Vulnerability at Work Is a Trap](https://standardgalactic.github.io/antivenom/rhetoric/flourishing-under-antagonism-oscilloscope.html)
+
+[Manufactured Interiority](https://standardgalactic.github.io/antivenom/Manufactured-Interiority.pdf)
+
+* [Why Language Models Cannot Suffer](https://standardgalactic.github.io/antivenom/manufactured-interiority-oscilloscope.html)
+
+[Selective Conscious](https://standardgalactic.github.io/research-projects/Selective-Conscience.pdf)
+
+* [Who Can Afford to Have a Conscience?](https://standardgalactic.github.io/research-projects/selective-conscience-oscilloscope.html)
+
+[Mind Reading Not Necessary](https://standardgalactic.github.io/research-projects/Mind-Reading-Not-Necessary.pdf)
+
+* [Why Clear Instructions Always Fail](https://standardgalactic.github.io/research-projects/mind-reading-not-necessary-oscilloscope.html)
+
+[Managed Visibility](https://standardgalactic.github.io/antivenom/rhetoric/Managed-Visibility.pdf)
+
+* [Why Visibility Is Not Capability](https://standardgalactic.github.io/antivenom/rhetoric/managed-visibility-oscilloscope.html)    
+
 [Predictive States in Language Models](https://standardgalactic.github.io/calculus/predictive-states-in-language-models.pdf)
 
 [Metaphysical Overdraft](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft.pdf)
@@ -474,12 +494,13 @@ Budgeted Repair and Convention Inheritance in Small Systems
 [Sufficient Projections](https://standardgalactic.github.io/antivenom/economics/sufficient_projections.pdf)
 
 * [Why Today's Summaries Fail Tomorrow](https://standardgalactic.github.io/antivenom/economics/player.html?track=3)
-
+<!--
 [Beyond the Token Budget](https://standardgalactic.github.io/computation/beyond-the-token-budget.pdf)
 
 [The Counterfeit Observation](https://standardgalactic.github.io/computation/counterfeit-observation.pdf)
 
 [The Sociality of Computation](https://standardgalactic.github.io/computation/sociality-of-computation.pdf)
+-->
 
 [Scoped Structural Rules](https://standardgalactic.github.io/antivenom/framework/scoped_structural_rules.pdf)
 <!--
