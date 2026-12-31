@@ -88,6 +88,10 @@ Some results could have issues.
 
 # Work in Progress
 
+[Hyper-Personalization](https://standardgalactic.github.io/antivenom/hyper-personalization.pdf)
+
+* [When Everything Is Made for You](https://standardgalactic.github.io/antivenom/hyper-personalization-oscilloscope.html)
+
 [Flourishing Under Antagonism](https://standardgalactic.github.io/antivenom/rhetoric/Flourishing-Under-Antagonism.pdf)
 
 * [Why Vulnerability at Work Is a Trap](https://standardgalactic.github.io/antivenom/rhetoric/flourishing-under-antagonism-oscilloscope.html)
@@ -114,6 +118,14 @@ Some results could have issues.
 
 * [Why a Convincing Performance Settles Nothing](https://standardgalactic.github.io/alphabet/epistemology/metaphysical-overdraft-oscilloscope.html)
                                                               
+[Ephemeral Feeds](https://standardgalactic.github.io/kitbash/Ephemeral%20Feeds.pdf)
+
+[Gallery Before Feed](https://standardgalactic.github.io/antivenom/opinion/Gallery%20Before%20Feed.pdf)
+
+[The Hostile Interface](https://standardgalactic.github.io/antivenom/The%20Hostile%20Interface.pdf)
+
+* [Why Algorithmic Feeds Erase Your Memory](https://standardgalactic.github.io/research/algorithmic-feeds-oscilloscope.html) — *Platform Dynamics*
+
 [Context Replacement in Feed Media](https://standardgalactic.github.io/research/context-replacement.pdf)
 
 * [How Digital Feeds Dismantle Your Memory](https://standardgalactic.github.io/research/context-replacement-oscilloscope.html)
